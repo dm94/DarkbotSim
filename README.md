@@ -1,7 +1,6 @@
 # DarkbotSim
 
-A pure-Java **simulator** for [DarkBot](https://github.com/darkbot-reloaded/DarkBot), the
-memory-bot for a flash browser game.
+A pure-Java **simulator** for [DarkBot](https://github.com/darkbot-reloaded/DarkBot)
 
 DarkBot normally reads the memory of a running Flash/browser process. `DarkbotSim`
 replaces that process with an in-JVM fake memory layer (`FakeMemory`) plus a
