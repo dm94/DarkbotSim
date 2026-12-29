@@ -215,7 +215,7 @@ public final class ScenarioRunner {
 
   // ----- Built-in NPC presets ----------------------------------------------
 
-  /** Catalogue of NPCs approximating DarkOrbit values. Extend as needed. */
+  /** Catalogue of NPCs approximating in-game values. Extend as needed. */
   public static final class NpcPreset {
     public final String name;
     public final double hp;
